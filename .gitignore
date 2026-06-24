@@ -1,0 +1,10 @@
+node_modules/
+.npm-cache/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+client/src/assets/shop-west-hero.png
+design/shop-west-phase-0-concept.png
